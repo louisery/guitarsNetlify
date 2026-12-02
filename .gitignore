@@ -4,8 +4,6 @@
 
 # Dependencies & builds
 node_modules/
-build/
-dist/
 coverage/
 
 # Environment & logs
